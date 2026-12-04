@@ -40,10 +40,6 @@ public class BackAccount {
 
 }
 
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Welcome to the Bank Account Management System!");
-    }
-}
+
 
 
