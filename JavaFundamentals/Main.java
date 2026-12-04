@@ -1,4 +1,4 @@
-package JavaFundamentals.src;
+package JavaFundamentals;
 
 public class Main {
     public static void main(String[] args) {
