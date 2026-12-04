@@ -38,12 +38,12 @@ public class BackAccount {
         return balance;
     }
 
-    public String getAccountNumber() {
-        return accountNumber;
-    }
-
 }
 
 public class Main {
-    public static void main(String[] args) {}
+    public static void main(String[] args) {
+        System.out.println("Welcome to the Bank Account Management System!");
+    }
 }
+
+
