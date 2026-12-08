@@ -7,36 +7,20 @@ public class BackAccount {
     private double balance;
 
     // Constructor
-    public BackAccount(String accountHolder, String accountNumber, double balance) {
+    public BackAccount(String accountHolder, String accountNumber, double initialBalance) {
         this.accountHolder = accountHolder;
         this.accountNumber = accountNumber;
-        this.balance = balance;
-    }
 
-    public void deposit(double amount) {
-        if (amount > 0) {
-            balance += amount;
-            System.out.println("Deposited: " + amount);
+        if (initialBalance >= 0) {
+            this.balance = initialBalance;
         } else {
-            System.out.println("Deposit amount must be positive.");
+            System.out.println("Initial balance cannot be negative.");
         }
+        
     }
 
-    public void withdraw(double amount) {
-        if (amount > 0 && amount <= balance) {
-            balance -= amount;
-            System.out.println("Withdrew: " + amount);
-        } else {
-            System.out.println("Invalid withdrawal amount.");
-        }
-    }
+    
 
-    public double displayBalance() {
-        System.out.println("Account Holder: " + accountHolder);
-        System.out.println("Account Number: " + accountNumber);
-        System.out.println("Balance: " + balance);
-        return balance;
-    }
 
 }
 
