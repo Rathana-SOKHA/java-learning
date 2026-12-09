@@ -8,17 +8,26 @@ public class Inheritance {
     public static void main (String[] args) {
         // System.out.println("Hello World");
 
-        Client client = new Client(1, "Rathana", "rathana@gmail.com");
+        // Client client = new Client(1, "Rathana", "rathana@gmail.com");
 
-        client.displayInfo();
-        client.displayRole();
-        client.postJob();
+        // client.displayInfo();
+        // client.displayRole();
+        // client.postJob();
 
-        Freelancer freelancer = new Freelancer(2, "Ya", "ya@gmail.com");
+        // Freelancer freelancer = new Freelancer(2, "Ya", "ya@gmail.com");
 
-        freelancer.displayInfo();
-        freelancer.displayRole();
-        freelancer.submitProposal();
+        // freelancer.displayInfo();
+        // freelancer.displayRole();
+        // freelancer.submitProposal();
+
+        // Exercise 1
+        SchoolStudent student = new SchoolStudent("Rathana", 21);
+        student.displayInfo();
+        student.study();
+
+        SchoolTeacher teacher = new SchoolTeacher("Y Rady", 30);
+        teacher.displayInfo();
+        teacher.tech();
     }
 }
 
@@ -81,4 +90,55 @@ class Freelancer extends User {
     public void displayRole() {
         System.out.println("Role: Freelancer Role");
     }
+}
+
+// =======================
+
+// Exercise1 : Persion Management
+
+class Person {
+    private String name;
+    private int age;
+
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void displayInfo() {
+        System.out.println("Name : " + getName());
+        System.out.println("Age : " + getAge());
+    }
+}
+
+class SchoolStudent extends Person {
+
+    public SchoolStudent(String name, int age) {
+        super(name, age);
+    }
+
+    public void study() {
+        System.out.println(getName() + " is studying");
+    }
+    
+}
+
+class SchoolTeacher extends Person {
+
+    public SchoolTeacher(String name, int age) {
+        super(name, age);
+    }
+
+    public void tech() {
+        System.out.println(getName() + " is teching");
+    }
+    
 }
