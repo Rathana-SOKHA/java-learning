@@ -39,7 +39,14 @@ public class BackAccount {
         }
     }
 
-
+    // Display account information and balance
+    public void displayAccountInfo() {
+        System.out.println("======== Bank Account Information ========");
+        System.out.println("Account Holder: " + accountHolder);
+        System.out.println("Account Number: " + accountNumber);
+        System.out.println("CurrentBalance: $ " + balance);
+        System.out.println("===========================================");
+    }
 }
 
 

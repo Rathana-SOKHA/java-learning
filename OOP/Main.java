@@ -11,6 +11,13 @@ public class Main {
         Teacher teacher = new Teacher("Y Rady", "IT Engineer");
 
         teacher.tech();
+
+        // Create back account objects
+        BackAccount account = new BackAccount("Rathana", "123456789", 1000.0);
+        account.displayAccountInfo();
+
+        account.deposit(500.0);
+        account.withdraw(1600.0);
     }
 
 }
