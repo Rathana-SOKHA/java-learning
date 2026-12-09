@@ -12,14 +12,30 @@ public class Polymorphism {
     public static void main(String[] args) {
         // System.out.println("Hello Polymorphism");
 
-        Calculator calculator = new Calculator();
+        // Calculator calculator = new Calculator();
 
-        System.out.println(calculator.add(10, 20));
+        // System.out.println(calculator.add(10, 20));
 
-        System.out.println(calculator.add(10, 20, 30));
+        // System.out.println(calculator.add(10, 20, 30));
 
-        System.out.println(calculator.add(10.5, 20.5));
+        // System.out.println(calculator.add(10.5, 20.5));
 
+        // create employee object
+        Employee developer = new Employee("Rathana", 1000);
+        Employee manager = new Employee("Sreydeth", 2000);
+
+        // store object in Employee array
+        Employee[] employees = {developer, manager};
+
+        // loop through the array
+        for (Employee emp : employees) {
+
+            System.out.println("Name: " + emp.getName());
+            System.out.println("Salary: $" + emp.getSalary());
+            System.out.println("Bonus: $" + emp.calculateBonus());
+
+            System.out.println("--------------------");
+        }
 
     }
 }
@@ -39,3 +55,55 @@ class Calculator {
         return a + b;
     }
 } 
+
+
+// =====================
+// Exercise: Employee System
+
+class Employee {
+    private String name;
+    private double salary;
+
+    public Employee(String name, double salary) {
+        this.name = name;
+        this.salary = salary;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public double getSalary() {
+        return salary;
+    }
+
+    public double calculateBonus() {
+        return 0;
+    }
+}
+
+// child class
+class Developer extends Employee {
+
+    public Developer(String name, double salary) {
+        super(name, salary);
+    }
+
+    @Override
+    public double  calculateBonus() {
+        return getSalary() * 0.10;
+    }
+    
+}
+
+// child class
+class Manager extends Employee {
+
+    public Manager(String name, double salary) {
+        super(name, salary);
+    }
+
+    public double calculateBonus() {
+        return getSalary() * 0.20;
+    }
+}
