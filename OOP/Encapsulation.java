@@ -86,3 +86,66 @@
 
 // please learn Encapsulation in java with me together. 
 
+package OOP;
+
+public class Encapsulation {
+    public static void main(String[] args) {
+        // System.out.println("Hello World");
+
+        // create student object
+        Student student = new Student("Rathana", 21, "rathanacoder@gmail.com");
+            
+
+    }
+}
+
+class Student {
+    // attribute
+    private String name;
+    private int age;
+    private String email;
+
+    // Constructure
+    public Student(String name, int age, String email) {
+        setName(name);
+        setAge(age);
+        setEmail(email);
+    }
+
+    // Name Getter and Setter
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        if (name != null && !name.trim().isEmpty()) {
+            this.name = name;
+        }
+    }
+
+    // Age Getter and Setter
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        if (age >= 1 && age <= 120) {
+            this.age = age;
+        } else {
+            System.out.println("Age must between 1 and 120");
+        }
+    }
+
+    // Email
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        if (email != null && !email.trim().isEmpty()) {
+            this.email = email;
+        } else {
+            System.out.println("Email cannot be empty");
+        }
+    }
+}
